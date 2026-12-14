@@ -22,6 +22,7 @@
 
 > [!IMPORTANT]
 > This project is not associated with Roblox Corporation!
+> Roblox is a trademark of Roblox Corporation.
 
 **Bubblestrap** is a modern fork of **Fishstrap**. It is a Roblox bootstrapper that adds extra features and makes customizing Roblox easier.
 
