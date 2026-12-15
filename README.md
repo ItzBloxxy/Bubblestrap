@@ -15,7 +15,7 @@
 </div>
 
 > [!CAUTION]
-> The only official places to download Bubblestrap are this GitHub repository and our website https://itzbloxxy.github.io/Bubblestrap-website/
+> The only official places to download Bubblestrap are this GitHub repository and our website https://bubblestrap.github.io/
 
 > [!NOTE]
 > **Bubblestrap only supports Windows 10 and later**.
