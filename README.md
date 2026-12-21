@@ -18,7 +18,7 @@
 > The only official places to download Bubblestrap are this GitHub repository and our website https://bubblestrap.github.io/
 
 > [!NOTE]
-> **Bubblestrap only supports Windows 10 and later**.
+> **Bubblestrap only supports 64-bit versions of Windows 10 and later.**
 
 > [!IMPORTANT]
 > This project is not associated with Roblox Corporation!
